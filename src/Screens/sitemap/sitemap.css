@@ -1,0 +1,106 @@
+.sm_service_head {
+	font-weight: 700;
+	font-size: 17px;
+	line-height: 22px;
+	color: #3c3c3c;
+	background-color: #54e6d4;
+	width: -moz-fit-content;
+	width: fit-content;
+	border-radius: 5px;
+	font-weight: 600;
+	line-height: 18px;
+	padding: 11px;
+	margin-bottom: 14px;
+}
+.breadcrumbs nav ol {
+	display: flex;
+	flex-wrap: wrap;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	color: var(--main-secondary);
+	align-items: center;
+}
+.breadcrumbs nav ol li a {
+	transition: 0.3s;
+	text-decoration: none !important;
+}
+.breadcrumbs nav ol li + li::before {
+	display: inline-block;
+	padding-right: 10px;
+	color: var(--main-bg);
+	content: '>';
+	font-size: 19px;
+	font-weight: 600;
+	margin-right: 10px;
+	margin-left: 14px;
+}
+.bd_breadCrumb_service_mainHead,
+.bd_date_n_timeOut,
+.bd_pageName {
+	font-size: 14px;
+	line-height: 21px;
+}
+.bd_breadCrumb_mainHead,
+.bd_date_n_timeOut,
+.bd_pageName {
+	font-size: 14px;
+	line-height: 21px;
+}
+.bd_pageName {
+	font-weight: 700;
+	color: #3c3c3c;
+}
+.bd_breadCrumb_mainHead,
+.bd_date_n_timeOut,
+.bd_pageName {
+	font-size: 14px;
+	line-height: 21px;
+}
+.bd_breadCrumb_mainHead {
+	font-style: normal;
+	font-weight: 400;
+	color: #9b9b9b;
+}
+a {
+	color: #585858;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 22px;
+	text-decoration-line: underline !important;
+}
+@media only screen and (max-width: 374px) {
+	.bd_breadCrumb_mainHead {
+		font-style: normal;
+		font-weight: 400;
+		white-space: nowrap;
+		width: 161px !important;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		color: #9b9b9b;
+	}
+}
+@media only screen and (max-width: 770px) {
+	.bd_breadCrumb_mainHead {
+		font-style: normal;
+		font-weight: 400;
+		white-space: nowrap;
+		width: 224px;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		color: #9b9b9b;
+	}
+}
+
+@media only screen and (max-width: 800px) and (min-width: 500px) {
+	.breadcrumbs nav ol {
+		align-items: center;
+		color: var(--main-secondary);
+		display: flex;
+		flex-wrap: wrap;
+		list-style: none;
+		margin: 0;
+		width: 500px !important;
+		padding: 0;
+	}
+}

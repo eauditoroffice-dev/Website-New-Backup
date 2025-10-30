@@ -1,0 +1,67 @@
+.popup-title {
+  background: #54e6d4;
+  width: -moz-fit-content;
+  width: fit-content;
+  border-radius: 5px;
+  font-weight: 700;
+  font-size: 15px;
+  color: #3c3c3c;
+  line-height: 18px;
+}
+.popup-uls {
+  list-style-type: none;
+  row-gap: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.popups {
+  z-index: 999;
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+.popup-search input {
+  background: #fff;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.12);
+  border-radius: 4px;
+  border: none;
+}
+.popup-search input:focus-visible {
+  outline: 0;
+  border: none;
+}
+.dropdown-content i {
+  position: absolute;
+  left: 18px;
+  top: 11px;
+  font-size: 20px;
+  color: #3c3c3c;
+}
+.popup_model_onScroll {
+  width: 100%;
+  height: 90vh;
+  overflow-y: scroll;
+  display: block !important;
+}
+.popup_model_onScroll_bg::-webkit-scrollbar-thumb {
+  -webkit-border-radius: 10px;
+  border-radius: 10px;
+  background: #ffff;
+  transition-duration: 5s;
+  transition-delay: 2s;
+  margin-left: -10px !important;
+}
+.R_custom_marg {
+  margin-left: 0.8rem !important;
+  margin-bottom: 2.5rem !important;
+}
+@media only screen and (min-width: 450px) {
+  .popup_search {
+    width: 333px !important;
+  }
+}
+@media only screen and (max-width: 450px) {
+  .ReactModal__Content {
+    max-width: 95% !important;
+    margin: 0 !important;
+  }
+}

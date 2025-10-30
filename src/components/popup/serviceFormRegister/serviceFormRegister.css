@@ -1,0 +1,80 @@
+.mainHead {
+	font-style: normal;
+	font-weight: 700;
+	font-size: 20px;
+	line-height: 30px;
+	text-align: center;
+	color: #3c3c3c;
+	width: 322px;
+	margin: 0 auto;
+}
+.para_sentence {
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 21px;
+	color: #3c3c3c;
+	width: 400px;
+}
+.email_success {
+	width: 157px;
+	height: 116px;
+}
+.popups::-webkit-scrollbar {
+	width: 19px;
+	background-color: #f5f5f5;
+}
+.popups::-webkit-scrollbar-track {
+	background-color: #ebebeb;
+	-webkit-border-radius: 10px;
+	border-radius: 10px;
+}
+.popups::-webkit-scrollbar-thumb {
+	-webkit-border-radius: 10px;
+	border-radius: 10px;
+	background: #54e6d4;
+}
+.popup_model_onScroll {
+	width: 100%;
+	height: 90vh;
+	overflow-y: scroll;
+	display: block !important;
+}
+.popup_model_onScroll_bg::-webkit-scrollbar-thumb {
+	-webkit-border-radius: 10px;
+	border-radius: 10px;
+	background: #ffff;
+	transition-duration: 5s;
+	transition-delay: 2s;
+}
+.ReactModal__Overlay {
+	position: fixed;
+	inset: 0px;
+	background-color: rgb(65 65 65 / 75%) !important;
+}
+@media only screen and (max-width: 500px) {
+	.mainHead {
+		font-style: normal;
+		font-weight: 700;
+		font-size: 20px;
+		line-height: 30px;
+		text-align: center;
+		color: #3c3c3c;
+		width: 100% !important;
+		margin: 0 auto;
+	}
+	.ReactModal__Overlay .ReactModal__Content {
+		position: absolute;
+		inset: 50% auto auto 50%;
+		border: 1px solid rgb(204, 204, 204);
+		background: rgb(255, 255, 255);
+		overflow: hidden;
+		border-radius: 20px;
+		outline: none;
+		padding: 0px;
+		margin-right: -50%;
+		transform: translate(-50%, -50%);
+		max-width: 90% !important;
+		min-height: 60vh;
+		max-height: 90vh;
+	}
+}

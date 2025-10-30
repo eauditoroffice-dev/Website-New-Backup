@@ -1,0 +1,85 @@
+const HtmlWebpackPlugin = require('html-webpack-plugin');
+const TerserPlugin = require('terser-webpack-plugin');
+const MiniCssExtractPlugin = require('mini-css-extract-plugin');
+const { CleanWebpackPlugin } = require('clean-webpack-plugin');
+const CssMinimizerPlugin = require('css-minimizer-webpack-plugin');
+const common = require('./webpack.common.config.js');
+const { merge } = require('webpack-merge');
+const CompressionPlugin = require('compression-webpack-plugin');
+
+module.exports = merge(common, {
+	mode: 'production',
+	optimization: {
+		minimize: true,
+		minimizer: [
+			`...`,
+			new CssMinimizerPlugin({
+				minimizerOptions: {
+					preset: [
+						'default',
+						{
+							discardComments: { removeAll: true },
+						},
+					],
+				},
+			}),
+		],
+		splitChunks: {
+			chunks: 'all',
+			maxSize: Infinity,
+			minSize: 0,
+			cacheGroups: {
+				jQuery: {
+					test: /[\\/]node_modules[\\/]jquery[\\/]/,
+					chunks: 'initial',
+					name: 'jquery',
+				},
+				bootstrap: {
+					test: /[\\/]node_modules[\\/]bootstrap[\\/]/,
+					chunks: 'initial',
+					name: 'bootstrap',
+				},
+				node_modules: {
+					test: /[\\/]node_modules[\\/]/,
+					name: 'node_modules',
+				},
+			},
+		},
+	},
+	module: {
+		rules: [
+			{
+				test: /\.(js|jsx)$/,
+				exclude: /node_modules/,
+				loader: 'babel-loader',
+			},
+			{
+				test: /\.css$/,
+				exclude: /\.module\.css$/,
+				use: [MiniCssExtractPlugin.loader, 'css-loader'],
+			},
+			{
+				test: /\.(png|svg|jpg|jpeg|gif|webp)$/i,
+				use: ['file-loader', 'image-webpack-loader'],
+				type: 'asset/resource',
+			},
+		],
+	},
+	plugins: [
+		new HtmlWebpackPlugin({ template: './public/index.html' }),
+		new MiniCssExtractPlugin({ filename: '[name].[contenthash:12].css' }),
+		new CleanWebpackPlugin({}),
+		new TerserPlugin({}),
+		new CompressionPlugin({
+			filename: '[path][base].gz',
+			algorithm: 'gzip',
+			test: /\.(js|css)$/,
+		}),
+		new CompressionPlugin({
+			filename: '[path][base].br',
+			algorithm: 'brotliCompress',
+			test: /\.(js|css)$/,
+			compressionOptions: { level: 11 },
+		}),
+	],
+});

@@ -1,0 +1,52 @@
+@media only screen and (max-width: 450px) {
+	.ReactModal__Content {
+		max-width: 95% !important;
+	}
+}
+ul li {
+	color: #585858 !important;
+	font-family: var(--poppins);
+	font-size: 14px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 34px;
+}
+.preview_samp {
+	box-shadow: 0 0 10px rgb(0 0 0 / 12%);
+	border-radius: 5px;
+	width: 228px;
+}
+.download_button {
+	height: 50px;
+	border-radius: 25px !important;
+	background: #5254f1;
+	color: #fff;
+	border: none;
+}
+.popups::-webkit-scrollbar {
+	width: 19px;
+	background-color: #f5f5f5;
+}
+.popups::-webkit-scrollbar-track {
+	background-color: #ebebeb;
+	-webkit-border-radius: 10px;
+	border-radius: 10px;
+}
+.popups::-webkit-scrollbar-thumb {
+	-webkit-border-radius: 10px;
+	border-radius: 10px;
+	background: #54e6d4;
+}
+.popup_model_onScroll {
+	width: 100%;
+	height: 90vh;
+	overflow-y: scroll;
+	display: block !important;
+}
+.popup_model_onScroll_bg::-webkit-scrollbar-thumb {
+	-webkit-border-radius: 10px;
+	border-radius: 10px;
+	background: #ffff;
+	transition-duration: 5s;
+	transition-delay: 2s;
+}

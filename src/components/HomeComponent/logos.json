@@ -1,0 +1,38 @@
+[
+  {
+    "img": "logoImg1",
+    "alt": "eauditor office",
+    "width": 58,
+    "height": 61
+  },
+  {
+    "img": "logoImg2",
+    "alt": "eauditor office",
+    "width": 137,
+    "height": 61
+  },
+  {
+    "img": "logoImg3",
+    "alt": "eauditor office",
+    "width": 82,
+    "height": 61
+  },
+  {
+    "img": "logoImg4",
+    "alt": "eauditor office",
+    "width": 243,
+    "height": 61
+  },
+  {
+    "img": "logoImg5",
+    "alt": "eauditor office",
+    "width": 58,
+    "height": 61
+  },
+  {
+    "img": "logoImg6",
+    "alt": "eauditor office",
+    "width": 120,
+    "height": 61
+  }
+]
